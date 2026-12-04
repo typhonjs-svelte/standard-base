@@ -254,14 +254,14 @@ declare namespace TJSMenu {
     menu?: TJSMenuData.Menu;
     /** @type {HTMLElement | string} */
     focusEl?: HTMLElement | string;
+    /** @type {Iterable<import('./types').TJSMenuData.Items> | (() => Iterable<import('./types').TJSMenuData.Items>)} */
+    items?: Iterable<TJSMenuData.Items> | (() => Iterable<TJSMenuData.Items>);
     /** @type {{ [key: string]: string | null }} */
     styles?: { [key: string]: string | null };
     /** @type {Function} */
     efx?: Function;
     /** @type {{ duration: number, easing: Function }} */
     transitionOptions?: { duration: number; easing: Function };
-    /** @type {Iterable<import('./types').TJSMenuData.Items> | (() => Iterable<import('./types').TJSMenuData.Items>)} */
-    items?: Iterable<TJSMenuData.Items> | (() => Iterable<TJSMenuData.Items>);
   };
   /** Events type alias for {@link TJSMenu | associated component}. */
   export type Events = { [evt: string]: CustomEvent<any> };
@@ -366,14 +366,14 @@ declare namespace TJSContextMenuImpl {
     id?: string | undefined;
     x?: number | undefined;
     y?: number | undefined;
-    /** @type {{ [key: string]: string | null }} */
-    styles?: { [key: string]: string | null };
-    /** @type {{ duration: number, easing: import('#runtime/svelte/easing').EasingFunction }} */
-    transitionOptions?: { duration: number; easing: _runtime_svelte_easing.EasingFunction };
     /**
      * @type {import('../types').TJSMenuData.Items[]}
      */
     items?: TJSMenuData.Items[];
+    /** @type {{ [key: string]: string | null }} */
+    styles?: { [key: string]: string | null };
+    /** @type {{ duration: number, easing: import('#runtime/svelte/easing').EasingFunction }} */
+    transitionOptions?: { duration: number; easing: _runtime_svelte_easing.EasingFunction };
     offsetX?: number | undefined;
     offsetY?: number | undefined;
     /** @type {string[]} */

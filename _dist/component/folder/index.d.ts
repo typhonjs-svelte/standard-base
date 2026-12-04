@@ -301,6 +301,8 @@ declare namespace TJSSvgFolder {
     options?: TJSFolder.InternalOptions;
     /** @type {boolean} */
     enabled?: boolean;
+    /** @type {import('./types').TJSFolder.Data} */
+    folder?: TJSFolder.Data;
     /** @type {object} */
     styles?: object;
     /** @type {(data?: { event?: KeyboardEvent | PointerEvent }) => void} */
@@ -309,8 +311,6 @@ declare namespace TJSSvgFolder {
     onOpen?: (data?: { event?: KeyboardEvent | PointerEvent }) => void;
     /** @type {(data?: { event?: PointerEvent }) => void} */
     onContextMenu?: (data?: { event?: PointerEvent }) => void;
-    /** @type {import('./types').TJSFolder.Data} */
-    folder?: TJSFolder.Data;
   };
   /** Events type alias for {@link TJSSvgFolder | associated component}. */
   export type Events = {
@@ -537,6 +537,8 @@ declare namespace TJSIconFolder {
     iconClosed?: string;
     /** @type {string} */
     iconOpen?: string;
+    /** @type {import('./types').TJSFolder.DataIcon} */
+    folder?: TJSFolder.DataIcon;
     /** @type {object} */
     styles?: object;
     /** @type {(data?: { event?: KeyboardEvent | PointerEvent }) => void} */
@@ -545,8 +547,6 @@ declare namespace TJSIconFolder {
     onOpen?: (data?: { event?: KeyboardEvent | PointerEvent }) => void;
     /** @type {(data?: { event?: PointerEvent }) => void} */
     onContextMenu?: (data?: { event?: PointerEvent }) => void;
-    /** @type {import('./types').TJSFolder.DataIcon} */
-    folder?: TJSFolder.DataIcon;
   };
   /** Events type alias for {@link TJSIconFolder | associated component}. */
   export type Events = {

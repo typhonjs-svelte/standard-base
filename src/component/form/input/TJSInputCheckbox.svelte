@@ -82,7 +82,7 @@
 </script>
 
 <TJSSlotLabel {label} {enabled} isPointer={true}>
-   <div class=tjs-input-container use:efx use:applyStyles={styles} on:pointerdown>
+   <div class=tjs-input-container use:efx use:applyStyles={styles} on:pointerdown role=presentation>
       <input class=tjs-input
              type=checkbox
              bind:checked={$store}

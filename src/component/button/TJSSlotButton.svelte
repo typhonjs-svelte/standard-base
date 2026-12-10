@@ -178,7 +178,8 @@
    {#if efx !== s_EFX_DEFAULT && enabled}
       <div bind:this={efxEl}
            class=tjs-slot-button-efx
-           use:efx />
+           use:efx >
+      </div>
    {/if}
 </div>
 

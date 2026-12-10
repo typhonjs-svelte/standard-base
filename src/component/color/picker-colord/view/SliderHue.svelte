@@ -186,6 +186,7 @@
          on:pointermove|preventDefault|stopPropagation={onPointerMove}
          on:pointerup|preventDefault|stopPropagation={onPointerUp}
          on:wheel|preventDefault|stopPropagation={onWheel}
+         role=slider
          aria-label="hue picker (arrow keyboard navigation)"
          aria-valuemin={0}
          aria-valuemax={360}

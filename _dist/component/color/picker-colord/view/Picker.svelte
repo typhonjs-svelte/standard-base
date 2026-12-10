@@ -164,7 +164,10 @@
          on:pointerdown|preventDefault={onPointerDown}
          on:pointermove|preventDefault|stopPropagation={onPointerMove}
          on:pointerup|preventDefault|stopPropagation={onPointerUp}
+         role=slider
+         aria-roledescription="2D slider"
          aria-label="saturation and brightness picker (arrow keyboard navigation)"
+         aria-valuenow={pos.x?.toFixed()}
          aria-valuemin={0}
          aria-valuemax={100}
          aria-valuetext="saturation {pos.x?.toFixed()}%, brightness {pos.y?.toFixed()}%"
